@@ -1,16 +1,16 @@
 {
   "app": "com.soltan.maqayasti",
-  "uiVersion": 2,
-  "minNativeVersionCode": 3,
+  "uiVersion": 4,
+  "minNativeVersionCode": 4,
   "bridgeVersion": 1,
-  "bundleUrl": "https://soltanowaies.github.io/apps/maqayasti-update/ui-v2.html",
-  "bundleSize": 158662,
-  "sha256": "5395592dc2635ebe6c353fc5be408a0172e778b8064d7b2b001a6eae0450833d",
+  "bundleUrl": "https://soltanowaies.github.io/apps/maqayasti-update/ui-v4.html",
+  "bundleSize": 265436,
+  "sha256": "e3c6f06dd9c00da3e2bc437c05195453d8e56c5d029f8397cce76ff27d18b04c",
   "latestNativeVersionCode": 3,
   "latestNativeVersionName": "1.2",
   "nativeDownloadUrl": "https://soltanowaies.github.io/apps/",
   "nativeReleaseNotes": "",
-  "publishedAt": "2026-12-21T04:18:35Z",
+  "publishedAt": "2026-12-21T09:55:09Z",
   "signatureAlgorithm": "SHA256withRSA",
-  "signature": "TUfy7XCpg3ph/6fbbC+I/XA+JfGnXKooXHqFXT1x2por9gQ9aBj4UvHzwqGZRZ4ElqYS1H2ardVHU/+/PMFS/i5PTMABXXg9Y8X4qO7f9uKWE2dihT7t6IknZhgRh6Xn/HA8Kz0/qyWk189tRQQGLVD1iDq9uRHJKWzk1Tf5tbLxqTCHju0glN8/WgGXQKlWKxIndJzpElNL4bezIznIXw5ye5jZN1PTrDWVN3qrRVT70W3kNi0x8CZFmpVZ0l/mT9KJjcrsLUga3UGK2wmm/aeVyVhAhIGv5VYmvID6CS4rYami0Ie0q2BHi0OemMXnzVL7SqNw5mJQsjDAjuNM/mf7ZsApoKeRZK7WRH/Jvm48Bf4qqJfWgTSZU1Bwimyf3jNFUYen2j+99VXBOdRhXLEdVd79Z+KWkOtqG/9M7sfuv8gH/O5iAT6I7Ph2MuWvvdvSVz0H8NN9Daq6LtQS9TDosk1C9waDsOMI1RyyIRwMQoHpU7EfoJm0XtffpIEGM7DRWCrTGNESj4M92WBTEjPP/Xe+PmBNxa7Tg+a3g5Q2oi/dzEFrlnkPzhF+RDGDrNuc3YDtQ1C4UiieJYVCp+kMz8nqQ6Ik3sPXw+GrETGtIPyEqwJdtkN4zbsS5tImTfZQqqQooQXceJJ8+QukmysW3oRT1lwxVybMU5uvuLs="
+  "signature": "XYbbbBjv8r4jMgrYjviicgMdryI+qHIPMfdgk1wSkrJCMdQIrgGDJUhwfEVamtRORa8/BVZfpCT6VG+jCtZAOt1rrI8vIhsuTteU9UWz4+/xOYT8ViZtBNW6QODc3IrPPt93aLCt4ggI9U2HRCPZZ/hFTVdogqkT3M76t3HXJ1dwYflNIOB7hvmkV61IAR0SPCg+ezldW2lIWE0wL0fX3XcNmkeqeseSQLIahtRaX1pKPtfF/zH3477WcaekdICHZZw376q0Q/CkLsL4q6Kaho34tfYKSwYv3qvQvcxI8jt2mFG8GK/QFAH+0yqund0aCCf4n6l5Q4k2EQuD3tvoMccsQECyv1INHGZDeg0D3Z2zWFlMjpf9VRhKVb+KLRMCWIautBGQnjiH2YBgWyin8xzkAPVi9S5NMWQ48ijiysjaFNO+Qwz69GbbHxnmP/R/rq2VKAV4zJoIOUUiwlgc/d5IfjwJdFyIEr2ps19M2nFDTlLaP6z+aoVxUSBqvnmS8M5vncmS7JFJgH3lNXkU2uj+MLbbzMRjncWJDZ2WMQ0YDek7OmOTaI/U1kgen2+bi9wRso+GcGWDBlZUpntIIMKzIMR7Sz2TSDIcyD7W19kkVl18UTOIsov0Zoq6X6bUBRWAjKV59uTbDzQ/+bOlmYc7prseNwVXk0tLEbbgjj8="
 }
