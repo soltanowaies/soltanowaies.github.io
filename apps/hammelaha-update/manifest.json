@@ -1,0 +1,16 @@
+{
+  "app": "com.soltan.hammelaha",
+  "uiVersion": 2,
+  "minNativeVersionCode": 21,
+  "bridgeVersion": 1,
+  "bundleUrl": "https://soltanowaies.github.io/apps/hammelaha-update/ui-v2.html",
+  "bundleSize": 292943,
+  "sha256": "f12bbae659b58bd968e63621ef3579d6490e4b7e85841c78ea23359a5298e74a",
+  "latestNativeVersionCode": 21,
+  "latestNativeVersionName": "3.0",
+  "nativeDownloadUrl": "https://soltanowaies.github.io/apps/",
+  "nativeReleaseNotes": "",
+  "publishedAt": "2026-12-21T03:32:20Z",
+  "signatureAlgorithm": "SHA256withRSA",
+  "signature": "Sv00E1i3oSw2cNV7sjcduszd40bptTTCzb/ImUaprIOgNH0YNdsYLCg/EJ1BiIw+fqdQBkDwfbrQLhLktisXj6QVcDmZ2d+mHqgGxW0NYga9eRcB97cn+acLIJZQeAXF485wXgFwwHXa1C6pHSLHcJaMO867m0d/duiiqtFr//y6UsHZKqkpPtQo9WtVWr+JrE4t7c06LGHJ6IUh1QTDxWewh9Esvizk8aFCpNmEStBPKBovND8gR6NDn3Av5Jylo+s/xhQbZ1bHfMwatIVTxfUVB7wTV5oFL488S4hWbHc7/1tFO05ZeLz06q+OTIChE3Lbp6ypQmkPX8yKE1TkLL5f48au8vzulHXJGhv7wmhxSeRk6KLCekyewn/RlO32DLikhxD+7eVCMGF8q6mx5S/MvCcGVKqfeYi1QMc7jTXqcrs6F9LDDWR8/0VDkVD09RLUA5H1TZpWG9Oz0zjEUtTs5E7HXEQ+FVc6dq5TKQUgK6TEpXsy2a2L6hAq/W3trA6C4/yQ2y14g2dLyy5RNbBVLuIn+qj2chLR0IRmsKKediryo7IFDBVD5ohwOoco0bELkkonaBF/MmLz42+2COqtR5Om9jg8StrlswHUEBXG/b2jdyb65fOzMOPMlg2tBFIXhlcSBP0bOAgrPUL0+FyPIMJut1ccNpr9cd1qYQk="
+}
