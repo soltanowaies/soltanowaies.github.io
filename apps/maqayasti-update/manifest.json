@@ -1,0 +1,16 @@
+{
+  "app": "com.soltan.maqayasti",
+  "uiVersion": 2,
+  "minNativeVersionCode": 3,
+  "bridgeVersion": 1,
+  "bundleUrl": "https://soltanowaies.github.io/apps/maqayasti-update/ui-v2.html",
+  "bundleSize": 158662,
+  "sha256": "5395592dc2635ebe6c353fc5be408a0172e778b8064d7b2b001a6eae0450833d",
+  "latestNativeVersionCode": 3,
+  "latestNativeVersionName": "1.2",
+  "nativeDownloadUrl": "https://soltanowaies.github.io/apps/",
+  "nativeReleaseNotes": "",
+  "publishedAt": "2026-12-21T04:18:35Z",
+  "signatureAlgorithm": "SHA256withRSA",
+  "signature": "TUfy7XCpg3ph/6fbbC+I/XA+JfGnXKooXHqFXT1x2por9gQ9aBj4UvHzwqGZRZ4ElqYS1H2ardVHU/+/PMFS/i5PTMABXXg9Y8X4qO7f9uKWE2dihT7t6IknZhgRh6Xn/HA8Kz0/qyWk189tRQQGLVD1iDq9uRHJKWzk1Tf5tbLxqTCHju0glN8/WgGXQKlWKxIndJzpElNL4bezIznIXw5ye5jZN1PTrDWVN3qrRVT70W3kNi0x8CZFmpVZ0l/mT9KJjcrsLUga3UGK2wmm/aeVyVhAhIGv5VYmvID6CS4rYami0Ie0q2BHi0OemMXnzVL7SqNw5mJQsjDAjuNM/mf7ZsApoKeRZK7WRH/Jvm48Bf4qqJfWgTSZU1Bwimyf3jNFUYen2j+99VXBOdRhXLEdVd79Z+KWkOtqG/9M7sfuv8gH/O5iAT6I7Ph2MuWvvdvSVz0H8NN9Daq6LtQS9TDosk1C9waDsOMI1RyyIRwMQoHpU7EfoJm0XtffpIEGM7DRWCrTGNESj4M92WBTEjPP/Xe+PmBNxa7Tg+a3g5Q2oi/dzEFrlnkPzhF+RDGDrNuc3YDtQ1C4UiieJYVCp+kMz8nqQ6Ik3sPXw+GrETGtIPyEqwJdtkN4zbsS5tImTfZQqqQooQXceJJ8+QukmysW3oRT1lwxVybMU5uvuLs="
+}
